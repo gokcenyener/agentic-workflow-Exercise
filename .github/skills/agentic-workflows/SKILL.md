@@ -53,6 +53,7 @@ If GitHub API, `gh api`, or GitHub MCP downloads return HTTP 403 (including a to
 - `.github/aw/debug-agentic-workflow.md`
 - `.github/aw/debug-bootstrap.md`
 - `.github/aw/debug-compilation.md`
+- `.github/aw/debug-evidence-triage.md`
 - `.github/aw/debug-live-testing.md`
 - `.github/aw/debug-model-engine-misconfiguration.md`
 - `.github/aw/debug-playbook.md`
