@@ -1,0 +1,19 @@
+---
+name: copilot-smoke-test
+description: Test Copilot CLI inference in GitHub Actions.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+engine:
+  id: copilot
+  copilot-sdk: false
+safe-outputs:
+  noop:
+---
+
+# Copilot Smoke Test
+
+Respond with the word SUCCESS.
+Do not modify any files.
+Use noop to report successful completion.
