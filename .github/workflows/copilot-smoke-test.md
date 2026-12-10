@@ -3,6 +3,9 @@ name: copilot-smoke-test
 description: Test Copilot CLI inference in GitHub Actions.
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - debug-copilot-cli
 permissions:
   contents: read
 engine:
