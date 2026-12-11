@@ -8,6 +8,7 @@ on:
       - debug-copilot-cli
 permissions:
   contents: read
+model-routing: false
 engine:
   id: copilot
   copilot-sdk: false
